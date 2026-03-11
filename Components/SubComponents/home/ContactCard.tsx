@@ -44,7 +44,7 @@ export const ContactCard = ({ title, icon, children }: CardProps) => (
 
 export const EmailCard = () => (
   <ContactCard title="Got a question?" icon={<Mail className="w-5 h-5 mr-3 text-red-700" />}>
-    <a href="mailto:info@woxwing.com">info@woxwing.com</a>
+    <a href="mailto:info@woxwing.com">info@company.com</a>
   </ContactCard>
 );
 
