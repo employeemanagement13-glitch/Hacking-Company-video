@@ -24,8 +24,8 @@ export const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Wabnet | Hacking Company",
-  description: "Wabnet a well known security services provider in all 7 continents. Our clients trust due to our secured solutions includes Google, Nvidia, Apple, Devsinc, OpenAI, MindhyveAI and many others. ",
+  title: "Company Name | Securing digital solutions in this vibe code era",
+  description: "Company Name a well known security services provider in all 7 continents. Our clients trust due to our secured solutions includes Google, Nvidia, Apple, Devsinc, OpenAI, MindhyveAI and many others. ",
 };
 
 export default function RootLayout({
